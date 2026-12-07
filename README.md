@@ -103,6 +103,14 @@ Os links para lojas VTEX IO atendidas via contribuições no GitHub da Avanti (`
 
 ---
 
+## Licença e Direitos Autorais
+
+`© 2026 Ana Carolina Verna. Todos os direitos reservados.`
+
+O código-fonte e os ativos deste repositório estão disponíveis publicamente para **leitura, execução local e avaliação técnica por recrutadores e empresas**. Não é permitida a cópia, redistribuição ou republicação como obra própria sem autorização prévia por escrito. Consulte o arquivo [LICENSE](./LICENSE) para os termos completos.
+
+---
+
 <div align="center">
 Desenvolvido por <a href="https://www.linkedin.com/in/ana-carolina-verna-687a57188/">Ana Carolina Verna</a> · <a href="https://pulso.ninho-br.com/portfolio/">pulso.ninho-br.com/portfolio</a>
 </div>
