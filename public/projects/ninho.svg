@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#FFF4DE"/>
+  <circle cx="820" cy="70" r="140" fill="#FFD28A"/>
+  <circle cx="80" cy="480" r="160" fill="#CDEBFF"/>
+  <rect x="88" y="86" width="784" height="368" rx="36" fill="#ffffff"/>
+  <text x="128" y="190" font-family="Arial Black, Arial, sans-serif" font-size="60" fill="#E85D04">Ninho</text>
+  <text x="128" y="246" font-family="Arial, sans-serif" font-size="24" fill="#7A4A2A">Controle parental · tarefas · mesada em dinheiro</text>
+  <rect x="128" y="290" width="200" height="42" rx="21" fill="#E85D04"/>
+  <text x="154" y="317" font-family="Arial, sans-serif" font-size="16" fill="#FFF4DE">AAB 1.0.5</text>
+  <rect x="344" y="290" width="220" height="42" rx="21" fill="#FFE3C2"/>
+  <text x="368" y="317" font-family="Arial, sans-serif" font-size="16" fill="#E85D04">Até 6 filhos</text>
+  <rect x="580" y="290" width="180" height="42" rx="21" fill="#163028"/>
+  <text x="608" y="317" font-family="Arial, sans-serif" font-size="16" fill="#FFF4DE">PT / EN</text>
+</svg>

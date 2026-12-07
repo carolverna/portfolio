@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#2f14d6"/>
+  <circle cx="140" cy="80" r="160" fill="#ff005c" opacity="0.35"/>
+  <circle cx="820" cy="460" r="200" fill="#4b2dff" opacity="0.8"/>
+  <rect x="90" y="88" width="780" height="364" rx="36" fill="#ffffff"/>
+  <text x="130" y="190" font-family="Arial Black, Arial, sans-serif" font-size="64" fill="#ff005c">Lume</text>
+  <text x="130" y="242" font-family="Arial, sans-serif" font-size="24" fill="#d4005c">Foco · tarefas · prova · água</text>
+  <rect x="130" y="286" width="150" height="42" rx="21" fill="#4b2dff"/>
+  <text x="158" y="313" font-family="Arial, sans-serif" font-size="16" fill="#ffffff">PT EN ES</text>
+  <rect x="296" y="286" width="150" height="42" rx="21" fill="#ff005c"/>
+  <text x="322" y="313" font-family="Arial, sans-serif" font-size="16" fill="#ffffff">5 temas</text>
+  <rect x="462" y="286" width="190" height="42" rx="21" fill="#efeaff"/>
+  <text x="484" y="313" font-family="Arial, sans-serif" font-size="16" fill="#4b2dff">3 dias grátis</text>
+</svg>

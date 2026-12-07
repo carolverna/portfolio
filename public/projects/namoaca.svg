@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#0B1210"/>
+  <text x="80" y="160" font-family="Arial Black, Arial, sans-serif" font-size="56" fill="#F4EFE2">NA MOSCA</text>
+  <text x="80" y="210" font-family="Arial, sans-serif" font-size="22" fill="#8B968C">Um toque. Mais um.</text>
+  <rect x="80" y="320" width="800" height="48" rx="24" fill="#171F1C"/>
+  <rect x="380" y="328" width="160" height="32" rx="16" fill="#9BE36A"/>
+  <rect x="520" y="320" width="8" height="48" fill="#F0C14B"/>
+</svg>

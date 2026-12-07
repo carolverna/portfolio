@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#1A2E1C"/>
+  <rect x="80" y="380" width="200" height="28" rx="8" fill="#58A048"/>
+  <rect x="320" y="300" width="160" height="28" rx="8" fill="#6BB05A"/>
+  <rect x="530" y="230" width="160" height="28" rx="8" fill="#D64840"/>
+  <rect x="720" y="150" width="160" height="28" rx="8" fill="#E8B040"/>
+  <circle cx="180" cy="350" r="16" fill="#F4EFE2"/>
+  <text x="80" y="80" font-family="Georgia, serif" font-size="40" fill="#F4EFE2">Pulo do Quintal</text>
+  <text x="80" y="120" font-family="Arial, sans-serif" font-size="20" fill="#A8C4A4">Obby Roblox · família</text>
+</svg>

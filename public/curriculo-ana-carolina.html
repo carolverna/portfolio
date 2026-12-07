@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <title>Currículo — Ana Carolina Verna</title>
+  <style>
+    @page { size: A4; margin: 12mm 14mm; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0 auto;
+      max-width: 820px;
+      padding: 24px 20px;
+      font-family: "Calibri", "Segoe UI", Arial, sans-serif;
+      font-size: 10.2pt;
+      line-height: 1.35;
+      color: #1a1f2b;
+    }
+    h1 { margin: 0 0 2px; font-size: 18.5pt; color: #0f2744; letter-spacing: -0.2px; }
+    .role { margin: 0 0 6px; font-size: 10.6pt; color: #2c4a6e; font-weight: 700; }
+    .contact { font-size: 9.8pt; color: #334; margin-bottom: 10px; }
+    .contact a { color: #0f2744; text-decoration: none; font-weight: 600; }
+    h2 {
+      margin: 12px 0 6px;
+      font-size: 10.4pt;
+      text-transform: uppercase;
+      letter-spacing: 0.55px;
+      color: #0f2744;
+      border-bottom: 1.4px solid #0f2744;
+      padding-bottom: 2px;
+    }
+    p, ul { margin: 0 0 5px; }
+    ul { padding-left: 17px; }
+    li { margin-bottom: 2.5px; }
+    .row { display: flex; justify-content: space-between; gap: 10px; font-weight: 700; margin-top: 6px; }
+    .muted { font-weight: 400; color: #445; font-size: 9.6pt; }
+    .skills { width: 100%; border-collapse: collapse; font-size: 9.8pt; }
+    .skills td { vertical-align: top; padding: 2px 8px 2px 0; }
+    .skills td:first-child { width: 28%; font-weight: 700; color: #0f2744; }
+    .print-bar { margin-bottom: 14px; display: flex; justify-content: flex-end; gap: 8px; }
+    .print-btn {
+      padding: 7px 14px; border: 1px solid #0f2744; border-radius: 6px;
+      background: #0f2744; color: #fff; font: inherit; font-weight: 600; cursor: pointer;
+    }
+    @media print {
+      body { padding: 0; }
+      .print-bar { display: none; }
+      a { color: inherit; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="print-bar">
+    <button class="print-btn" onclick="window.print()">Salvar como PDF / Imprimir</button>
+  </div>
+
+  <h1>ANA CAROLINA VERNA</h1>
+  <p class="role">Desenvolvedora Full Stack Júnior | Front-end (React, TypeScript, VTEX IO) | Node.js</p>
+  <p class="contact">
+    Itaboraí, RJ (Disponível para atuação Remota ou Híbrida)<br />
+    Telefone/WhatsApp: (21) 96551-7422 · E-mail: <a href="mailto:anacarolinaverna@hotmail.com">anacarolinaverna@hotmail.com</a><br />
+    LinkedIn: <a href="https://www.linkedin.com/in/anacarolinaverna" target="_blank" rel="noreferrer">linkedin.com/in/anacarolinaverna</a> ·
+    GitHub: <a href="https://github.com/carolverna" target="_blank" rel="noreferrer">github.com/carolverna</a> ·
+    Projeto em produção: <a href="https://pulso.ninho-br.com" target="_blank" rel="noreferrer">pulso.ninho-br.com</a>
+  </p>
+
+  <h2>Resumo Profissional</h2>
+  <p>Desenvolvedora com experiência prática em desenvolvimento e sustentação de e-commerces utilizando React, TypeScript e VTEX IO. Atuação sólida na criação de interfaces responsivas a partir do Figma, componentes de conversão e compra, integrações com APIs REST e GraphQL, investigação de incidentes (troubleshooting) e fluxo completo de entrega em equipe (Git, pull requests, code review e homologação). Vivência prévia em automação de processos e análise de dados com Python, SQL, Power BI e Excel. Graduanda em Engenharia de Software, com formação Full Stack Java em fase de conclusão e estudos contínuos em Cibersegurança.</p>
+
+  <h2>Competências Técnicas</h2>
+  <table class="skills">
+    <tr><td>Front-end</td><td>React, TypeScript, JavaScript (ES6+), HTML5, CSS3, Sass/SCSS, Design Responsivo, Consumo de APIs, Figma</td></tr>
+    <tr><td>Back-end e Integrações</td><td>Node.js, APIs REST, GraphQL, Funções Serverless, Webhooks, OpenAI API, Google Gemini, Resend, Upstash Redis</td></tr>
+    <tr><td>E-commerce (VTEX)</td><td>VTEX IO, Store Framework, VTEX FastStore, Site Editor, Master Data, Message Center, VTEX CLI, Regras de SKU e Checkout</td></tr>
+    <tr><td>Dados e Automação</td><td>Python, SQL, Power BI, Excel Avançado, RPA e Análise de Indicadores</td></tr>
+    <tr><td>Qualidade e AppSec</td><td>Git, GitHub, Pull Requests, Code Review, DevTools, Postman, Guard Clauses, AppSec, Redes/Portas e Logs HTTP</td></tr>
+    <tr><td>Em Formação (Java)</td><td>Java, Spring Boot, MySQL, JUnit, Mockito</td></tr>
+  </table>
+
+  <h2>Experiência em Desenvolvimento</h2>
+  <div class="row">
+    <span>Avanti — Estagiária de Desenvolvimento e Sustentação de E-commerce</span>
+    <span class="muted">Dez/2025 – Set/2026</span>
+  </div>
+  <ul>
+    <li><strong>Interfaces e Experiência de Compra:</strong> Desenvolvimento e evolução de PDPs, galerias, filtros, menus e minicarrinho com React, TypeScript e VTEX IO, fiéis ao Figma para desktop e mobile.</li>
+    <li><strong>Componentes e Regras de Negócio:</strong> Buybox flutuante, alerta de estoque por SKU, seletores de variação e cálculo de parcelamento integrado à API de simulação do checkout.</li>
+    <li><strong>Integrações e Resiliência:</strong> Fluxo de cadastro B2B/atacado via VTEX Master Data e Message Center com tratamento de exceções para preservar a captura do lead.</li>
+    <li><strong>Sustentação e Versionamento:</strong> Troubleshooting de incidentes em produção, Git/GitHub (branches, PRs, code review, homologação). Clientes: Recco, Carajás, Tatiana Loureiro, Afubra, Casas da Água e Elian.</li>
+  </ul>
+
+  <h2>Projetos em Produção e Prática Técnica</h2>
+  <div class="row">
+    <span>Pulso — Plataforma Multilíngue de Tecnologia e Newsletter (pulso.ninho-br.com)</span>
+    <span class="muted">Out/2026 – Atual</span>
+  </div>
+  <ul>
+    <li>Aplicação web responsiva e newsletter automatizada em PT/EN/ES com double opt-in, Node.js serverless, Upstash Redis, Resend, Google Gemini API e deploy contínuo na Vercel.</li>
+  </ul>
+  <div class="row">
+    <span>Ninho — Controle Parental &amp; Rotina Familiar (Google Play)</span>
+    <span class="muted">2026</span>
+  </div>
+  <ul>
+    <li>Aplicativo publicado na Google Play em React Native, Expo, TypeScript, Zustand e Firebase, com 8 temas e fluxos para responsáveis e filhos.</li>
+  </ul>
+  <div class="row">
+    <span>Sistema de Q&amp;A por Produto &amp; Customização Storefront | Innovation Class (VTEX)</span>
+    <span class="muted">2026</span>
+  </div>
+  <ul>
+    <li>Front-end e back-end com queries/mutations GraphQL, resolvers em Node.js e persistência no Master Data vinculada ao SKU; customização modular em VTEX FastStore (React, TypeScript, SCSS).</li>
+  </ul>
+
+  <h2>Experiências Anteriores (Dados, Automação e Negócios)</h2>
+  <div class="row"><span>Ogui — Estagiária de Divulgações e Soluções</span><span class="muted">Jul/2024 – Out/2025</span></div>
+  <p>Automação de planilhas em Excel e desenvolvimento de dashboards no Power BI para dados operacionais e relatórios GRI.</p>
+  <div class="row"><span>TV Globo — Planejamento e Desenvolvimento de Relatórios de Audiência (RPA)</span><span class="muted">Ago/2024 – Dez/2024</span></div>
+  <p>Coleta automatizada e análise de dados de redes sociais do programa Estrela da Casa para suporte ao planejamento digital.</p>
+  <div class="row"><span>TIM — Estagiária em Revenue Accounting</span><span class="muted">Dez/2023 – Jun/2024</span></div>
+  <p>Automação de rotinas e planilhas de receitas pré-pagas utilizando Python e SQL para conciliação financeira e validação de regras de negócio.</p>
+  <div class="row"><span>TV Globo — Estagiária em Análise de Dados e Redes Sociais</span><span class="muted">Set/2022 – Dez/2023</span></div>
+  <p>Extração e análise de métricas de redes sociais (Multishow, Canal Off e Bis), grades de programação e comportamento de usuários.</p>
+  <div class="row"><span>YetziCom — Atendimento e Insights Analyst</span><span class="muted">Nov/2020 – Abr/2023</span></div>
+  <p>Gestão de atendimento ao cliente, briefings técnicos e acompanhamento de KPIs de campanhas.</p>
+
+  <h2>Formação Acadêmica, Certificações e Idiomas</h2>
+  <ul>
+    <li><strong>Bacharelado em Engenharia de Software</strong> — Unicesumar (Em andamento · previsão Dez/2027)</li>
+    <li><strong>Formação Desenvolvedor Web Full Stack Java</strong> — EBAC (Em fase de conclusão)</li>
+    <li><strong>Bootcamp Cibersegurança</strong> — Santander / DIO (Concluído em Set/2026) · <strong>Analista de Marketing Digital</strong> — ComSchool (2021)</li>
+    <li><strong>Idiomas:</strong> Português (Nativo) · Inglês (Intermediário / Avançado em desenvolvimento — leitura técnica de documentações, logs e ferramentas)</li>
+  </ul>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#2a1020"/>
+  <rect x="0" y="0" width="960" height="540" fill="url(#g)"/>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffd0dc"/>
+      <stop offset="1" stop-color="#fff3e8"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="700" cy="280" rx="120" ry="108" fill="#f2b86d"/>
+  <circle cx="660" cy="250" r="10" fill="#5a2a3a"/>
+  <circle cx="740" cy="250" r="10" fill="#5a2a3a"/>
+  <path d="M670 300 Q700 322 730 300" stroke="#5a2a3a" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <text x="90" y="210" font-family="Arial Black, Arial, sans-serif" font-size="64" fill="#5a2a3a">Mimo</text>
+  <text x="90" y="268" font-family="Arial, sans-serif" font-size="24" fill="#8a3d54">Bichinho original · fome, banho, sono, loja</text>
+  <rect x="90" y="310" width="210" height="42" rx="21" fill="#ff8fb3"/>
+  <text x="118" y="337" font-family="Arial, sans-serif" font-size="16" fill="#5a2a3a">Não é cópia</text>
+</svg>
