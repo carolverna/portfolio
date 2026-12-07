@@ -4,15 +4,15 @@
 
 **Desenvolvedora Full Stack Júnior · React, TypeScript & VTEX IO · Dados, RPA & Cibersegurança (AppSec)**
 
-[![Acessar Portfólio](https://img.shields.io/badge/Portf%C3%B3lio_ao_Vivo-pulso.ninho--br.com%2Fportfolio-a855f7?style=for-the-badge&logo=vercel&logoColor=white)](https://pulso.ninho-br.com/portfolio/)
-[![Currículo HTML/PDF](https://img.shields.io/badge/Curr%C3%ADculo-Abrir_HTML_%2F_PDF-181826?style=for-the-badge&logo=readthedocs&logoColor=c084fc)](https://pulso.ninho-br.com/portfolio/curriculo-ana-carolina.html)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ana_Carolina_Verna-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ana-carolina-verna-687a57188/)
+[![Acessar Portfólio](https://img.shields.io/badge/Portfolio_ao_Vivo-pulso.ninho--br.com-a855f7?style=for-the-badge&logo=vercel&logoColor=white)](https://pulso.ninho-br.com/portfolio/)
+[![Currículo HTML/PDF](https://img.shields.io/badge/Curriculo-HTML_e_PDF-181826?style=for-the-badge&logo=readthedocs&logoColor=c084fc)](https://pulso.ninho-br.com/portfolio/curriculo-ana-carolina.html)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ana_Carolina_Verna-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ana-carolina-verna-687a57188/)
 
 ![React](https://img.shields.io/badge/React-19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-7-646CFF?style=flat-square&logo=vite&logoColor=white)
-![VTEX IO](https://img.shields.io/badge/VTEX_IO_%26_FastStore-Arquitetura-F71963?style=flat-square)
-![AppSec](https://img.shields.io/badge/Ciberseguran%C3%A7a-AppSec_%26_LGPD-c084fc?style=flat-square)
+![VTEX IO](https://img.shields.io/badge/VTEX_IO-FastStore-F71963?style=flat-square)
+![AppSec](https://img.shields.io/badge/AppSec-Ciberseguranca_e_LGPD-7c3aed?style=flat-square)
 
 <br />
 
